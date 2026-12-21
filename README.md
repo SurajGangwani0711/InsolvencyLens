@@ -1,4 +1,4 @@
-# Company Bankruptcy Prediction: cluster, then stack
+# InsolvencyLens: company bankruptcy prediction (cluster, then stack)
 
 Predicting which Taiwanese companies will go bankrupt from 95 financial ratios, when only **3.4 %** of
 the training companies actually did. Similar companies are first grouped with **K-Means**. Each group
@@ -354,8 +354,8 @@ flowchart LR
 ## Quickstart
 
 ```bash
-git clone https://github.com/SurajGangwani0711/Company-Bankruptcy-Prediction.git
-cd Company-Bankruptcy-Prediction
+git clone https://github.com/SurajGangwani0711/InsolvencyLens.git
+cd InsolvencyLens
 make setup          # .venv + editable install (Python 3.10+)
 make labels         # optional: recover test labels from UCI (needs internet; already committed)
 make all            # train → reports/submission.csv → figures + RESULTS.md   (~1 min)
