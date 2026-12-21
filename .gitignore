@@ -1,0 +1,15 @@
+# Environments
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Trained artefacts (rebuild with `make train`)
+models/*.joblib
+models/*.pkl
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
